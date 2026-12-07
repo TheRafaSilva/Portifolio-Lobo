@@ -1,0 +1,145 @@
+.experiencia {
+  display: grid;
+  padding-right: 2rem;
+  padding-left: 2rem;
+  font-family: "Fira Sans";
+  gap: 7rem;
+  grid-template-columns: 1fr 2fr;
+}
+.experiencia-titulo {
+  font-size: 9rem;
+  width: 4ch;
+  word-break: break-all;
+  text-transform: uppercase;
+  color: #e0e0e0;
+  margin-top: 2rem;
+  font-weight: 400;
+}
+
+.apresentacao-experiencia {
+  margin-bottom: 3.75rem;
+  line-height: 2rem;
+  font-size: 1.5rem;
+  margin-top: 1.675rem;
+}
+
+.experiencia-card-item {
+  background-color: #f0f0f0;
+  padding: 1.725rem;
+  border-radius: 5px;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: auto 1fr;
+}
+
+.descricao-experiencia {
+  max-width: 35ch;
+  color: #525252;
+  font-size: 0.875rem;
+}
+
+.lista-experiencia-tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: 0.625rem;
+}
+
+.lista-experiencia-tecnologias li {
+  font-size: 0.875rem;
+  padding: 0.625rem 0.3125rem;
+  border-radius: 0.125rem;
+  background-color: #fff;
+}
+
+.experiencia-card-item {
+  position: relative;
+  margin-bottom: 1.275rem;
+}
+
+.experiencia-card-item::before {
+  content: "";
+  position: absolute;
+  background-image: linear-gradient(#b6f829, #67dd0a);
+  width: 6px;
+  display: block;
+  left: -5px;
+  top: 30px;
+  height: 20px;
+}
+
+.experiencia-card-item h3 {
+  position: relative;
+}
+
+.experiencia-card-item .experiencia-before::before {
+  content: "";
+  position: absolute;
+  left: -100px;
+  top: 5px;
+  font-size: 0.675rem;
+  font-weight: 100;
+  width: 3.125rem;
+}
+
+.experiencia-card-item .bikcraft-empresa::before {
+  content: "2045";
+  text-align: right;
+}
+.experiencia-card-item .surfbot-empresa::before {
+  text-align: right;
+  content: "2044-45";
+}
+.experiencia-card-item .brafe-empresa::before {
+  text-align: right;
+  content: "2044";
+}
+
+.ano {
+  display: none;
+}
+
+@media (max-width: 800px) {
+  .experiencia {
+    gap: 2rem;
+    grid-template-columns: 1fr;
+  }
+
+  .ano {
+    display: block;
+    color: #141414;
+    font-size: 0.865rem;
+  }
+
+  .experiencia-card-item .experiencia-before::before {
+    display: none;
+  }
+
+  .experiencia-titulo {
+    width: auto;
+    word-break: initial;
+    font-size: 5rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 515px) {
+  .experiencia-titulo {
+    font-size: 3rem;
+  }
+  .apresentacao-experiencia {
+    font-size: 1rem;
+    margin: 0 0 1.875rem 0;
+    line-height: 30px;
+  }
+
+  .experiencia-card-item {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .experiencia-titulo {
+    margin-top: 3rem;
+  }
+}
