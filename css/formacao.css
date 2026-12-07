@@ -1,0 +1,165 @@
+.titulo-formacao {
+  font-size: 8rem;
+  max-width: 5ch;
+  text-transform: uppercase;
+  word-break: break-all;
+  color: #000;
+}
+
+.container-formacao {
+  background-color: #141414;
+  padding-top: 7rem;
+}
+
+.container-universidades {
+  padding-bottom: 4rem;
+}
+
+.bg-container {
+  display: grid;
+  padding: 2rem;
+  gap: 4rem;
+  font-family: "Fira Sans", Arial, Helvetica, sans-serif;
+  grid-template-columns: auto 2fr;
+}
+
+@media (max-width: 870px) {
+  .bg-container {
+    grid-template-columns: 1fr;
+  }
+
+  .titulo-formacao {
+    word-break: keep-all;
+    text-align: center;
+  }
+}
+
+@media (max-width: 700px) {
+  .titulo-formacao {
+    font-size: 6rem;
+  }
+}
+
+.descricao-formacao {
+  color: #a3a3a3;
+  padding-bottom: 3rem;
+  line-height: 22px;
+  font-size: 1.5rem;
+}
+
+.descricao-formacao strong {
+  color: #f7f7f7;
+}
+
+.container-universidades {
+  display: flex;
+  align-items: stretch;
+  gap: 2rem;
+}
+
+@media (max-width: 550px) {
+  .container-universidades {
+    flex-wrap: wrap;
+  }
+
+  .titulo-formacao {
+    font-size: 4rem;
+  }
+
+  .container-formacao {
+    padding-top: 1rem;
+  }
+}
+
+.card-universidade {
+  flex: 1;
+  padding: 1.875rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #000;
+  border-radius: 12px;
+  position: relative;
+}
+
+.card-universidade::before {
+  content: "";
+  width: 5px;
+  height: 12px;
+  left: -6px;
+  position: absolute;
+  display: block;
+  background-image: linear-gradient(#b6f829, #67dd0a);
+}
+
+.tipo-curso,
+.nome-universidade {
+  font-size: 0.875rem;
+  color: #a3a3a3;
+}
+
+.nome-curso {
+  font-size: 1;
+  padding-top: 1rem;
+  padding-bottom: 2.125rem;
+  color: #f7f7f7;
+}
+
+.titulo-cursos-intensivos {
+  margin-bottom: 1.675rem;
+  color: #8f8f8f;
+  font-size: 0.875rem;
+}
+
+.curso-intensivo-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  justify-content: space-between;
+}
+
+.idioma {
+  gap: 1rem;
+  justify-content: start;
+}
+
+.nome-curso-intensivo {
+  color: #f7f7f7;
+}
+
+.carga-horaria-curso-intensivo {
+  color: #8f8f8f;
+}
+
+.curso-intensivos-container {
+  padding-bottom: 3rem;
+}
+
+.titulo-cursos-intensivos {
+  gap: 1.125rem;
+  position: relative;
+}
+
+.titulo-cursos-intensivos::before {
+  display: block;
+  width: 20px;
+  top: -5px;
+  left: -40px;
+  position: absolute;
+  height: 20px;
+}
+
+.curso-titulo::before {
+  content: url("../img/cursos.svg");
+}
+.idioma-titulo::before {
+  content: url("../img/idiomas.svg");
+}
+
+@media (max-width: 500px) {
+  .titulo-cursos-intensivos::before {
+    position: initial;
+    margin-bottom: 1rem;
+    display: block;
+  }
+}

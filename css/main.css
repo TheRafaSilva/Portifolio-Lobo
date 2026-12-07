@@ -2,14 +2,6 @@
   margin: 0 auto;
 }
 
-.grid-container {
-  padding: 0 2rem;
-  display: grid;
-  font-family: "Fira Sans", Arial, Helvetica, sans-serif;
-  grid-template-columns: 1fr 2fr;
-  gap: 8.75rem;
-}
-
 .titulo-main {
   font-size: 4.5rem;
   max-width: 15ch;
