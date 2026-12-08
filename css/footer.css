@@ -1,0 +1,49 @@
+.bg-dark-footer {
+  background-color: #000;
+  color: #f7f7ff;
+  font-family: "Fira Sans";
+  padding-top: 7rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.apresentacao-footer {
+  color: #8f8f8f;
+  max-width: 35ch;
+  font-size: 1.2rem;
+  line-height: 26px;
+}
+
+.grid-footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+@media (max-width: 730px) {
+  .grid-footer {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 550px) {
+  .bg-dark-footer {
+    padding-top: 3rem;
+  }
+}
+
+.formas-de-contato li {
+  font-size: 1.875rem;
+  margin-bottom: 0.875rem;
+}
+
+@media (max-width: 730px) {
+  .formas-de-contato li {
+    font-size: 1rem;
+  }
+}
+
+.direitos-reservados {
+  margin-top: 1rem;
+  color: #8f8f8f;
+}
